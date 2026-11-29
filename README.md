@@ -2,6 +2,8 @@
 
 Yuyang Zhang, Yifu Zhang, Xuehai Zhou, Xiaoyin Chen. NeurIPS 2026. [Paper](paper/paper.pdf) ([LaTeX source](paper/latex/)) | [Poster (PDF)](paper/poster.pdf)
 
+![NeurIPS 2026 poster for A Measure-Theoretic Analysis of Reasoning in Transformers](paper/poster.png)
+
 We map search trajectories to 12 structural features, measure the shift between trajectory distributions with
 the Wasserstein-1 distance, and bound out-of-distribution risk in terms of the positional encoding (APE or RoPE),
 depth and width of a Transformer. The experiments train 54 Transformer configurations (9 architectures x 3 training
